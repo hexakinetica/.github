@@ -2,7 +2,7 @@
 
 > **Accessible robot arm platform built around hardware, motion control, software, and simulation.**
 
-HexaKinetica is an early-stage robotics project focused on building a practical robot arm ecosystem.
+HexaKinetica is a robotics project focused on building a practical robot arm ecosystem.
 
 The long-term goal is **HexaArm Medium Pro** — a medium-class robot arm platform for real-world robotics tasks.
 
