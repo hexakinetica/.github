@@ -31,9 +31,18 @@ The arm is simulated inside [HexaStudio Desktop](https://github.com/hexakinetica
 
 ## For makers and engineers
 
-- [HexaArm Mini](https://github.com/hexakinetica/HexaArm-Mini) is a desktop arm you print yourself, with the models, print files and robot description.
-- [The RDT Book](https://github.com/hexakinetica/RDT-book) explains in 345 pages how a robot controller works.
-- [HexaLabs](https://github.com/hexakinetica-labs) holds our drivers, experiments and research.
+<table>
+  <tr>
+    <td width="33%"><a href="https://github.com/hexakinetica/HexaArm-Mini"><img src="https://raw.githubusercontent.com/hexakinetica/.github/main/docs/card-mini.jpg" alt="HexaArm Mini"></a></td>
+    <td width="33%"><a href="https://github.com/hexakinetica/RDT-book"><img src="https://raw.githubusercontent.com/hexakinetica/.github/main/docs/card-book.jpg" alt="The RDT Book"></a></td>
+    <td width="33%"><a href="https://github.com/hexakinetica-labs"><img src="https://raw.githubusercontent.com/hexakinetica/.github/main/docs/card-labs.jpg" alt="HexaLabs"></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://github.com/hexakinetica/HexaArm-Mini">HexaArm Mini</a></b><br>A desktop arm you print yourself.</td>
+    <td valign="top"><b><a href="https://github.com/hexakinetica/RDT-book">The RDT Book</a></b><br>How a robot controller works, in 345 pages.</td>
+    <td valign="top"><b><a href="https://github.com/hexakinetica-labs">HexaLabs</a></b><br>Our drivers, experiments and research.</td>
+  </tr>
+</table>
 
 ## Work with us
 
