@@ -1,131 +1,40 @@
-# HexaKinetica
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hexakinetica/.github/main/docs/banner.jpg" width="100%" alt="Hexakinetica: robotics, engineered as one">
+</p>
 
-> **Accessible robot arm platform built around hardware, motion control, software, and simulation.**
+<p align="center">
+  <a href="https://github.com/hexakinetica/HexaStudio-Desktop"><img src="https://raw.githubusercontent.com/hexakinetica/.github/main/docs/download.png" height="52" alt="Download HexaStudio for Windows"></a>
+  &nbsp;
+  <a href="https://www.youtube.com/@hexakinetica"><img src="https://raw.githubusercontent.com/hexakinetica/.github/main/docs/watch.png" height="52" alt="Watch on YouTube"></a>
+  &nbsp;
+  <a href="mailto:contact@hexakinetica.com"><img src="https://raw.githubusercontent.com/hexakinetica/.github/main/docs/write.png" height="52" alt="Write to us"></a>
+</p>
 
-HexaKinetica is a robotics project focused on building a practical robot arm ecosystem.
+Hexakinetica builds an industrial robot as one system: the arm, its control cabinet and the software are designed together.
 
-The long-term goal is **HexaArm Medium Pro** — a medium-class robot arm platform for real-world robotics tasks.
+<table>
+  <tr>
+    <td width="33%"><a href="https://github.com/hexakinetica/HexaArm-Medium"><img src="https://raw.githubusercontent.com/hexakinetica/.github/main/docs/card-arm.jpg" alt="HexaArm Medium"></a></td>
+    <td width="33%"><a href="https://github.com/hexakinetica/HexaCore"><img src="https://raw.githubusercontent.com/hexakinetica/.github/main/docs/card-cabinet.jpg" alt="HexaCore"></a></td>
+    <td width="33%"><a href="https://github.com/hexakinetica/HexaStudio"><img src="https://raw.githubusercontent.com/hexakinetica/.github/main/docs/card-studio.jpg" alt="HexaStudio"></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://github.com/hexakinetica/HexaArm-Medium">HexaArm Medium</a></b><br>The arm: six axes, 6 kg, 1200 mm.</td>
+    <td valign="top"><b><a href="https://github.com/hexakinetica/HexaCore">HexaCore</a></b><br>The cabinet: six drives, the computer and the safety relays.</td>
+    <td valign="top"><b><a href="https://github.com/hexakinetica/HexaStudio">HexaStudio</a></b><br>The software: teach and run the arm without code.</td>
+  </tr>
+</table>
 
-We are moving toward that goal step by step: starting with smaller open hardware, controller architecture, motion software, simulation tools, and validation platforms.
+## Try the robot today
 
----
+The arm is simulated inside [HexaStudio Desktop](https://github.com/hexakinetica/HexaStudio-Desktop), a free program for Windows. Watch it [weld a circular seam](https://youtu.be/5zJwAwRcbZ4) or [stack a pallet](https://youtu.be/BbrmQeKPeew), then teach it a job of your own.
 
-## Direction
+## For makers and engineers
 
-### [HexaArm Medium Pro](https://github.com/hexakinetica/HexaArm-Medium)
+- [HexaArm Mini](https://github.com/hexakinetica/HexaArm-Mini) is a desktop arm you print yourself, with the models, print files and robot description.
+- [The RDT Book](https://github.com/hexakinetica/RDT-book) explains in 345 pages how a robot controller works.
+- [HexaLabs](https://github.com/hexakinetica-labs) holds our drivers, experiments and research.
 
-**HexaArm Medium Pro** is the main product direction of the project.
+## Work with us
 
-It is not part of the Maker line and is not positioned as a finished open-hardware release yet. The repository is currently used as a high-level overview of the target platform and development direction.
-
-Status: **CAD design / under development**
-
----
-
-## Current Building Blocks
-
-### Software
-
-#### [HexaStudio](https://github.com/hexakinetica/HexaStudio)
-
-Operator interface and simulation environment.
-
-HexaStudio is being developed as the main software layer for working with HexaKinetica robots: motion preview, robot operation, simulation, and future hardware integration.
-
-Status: **active development**
-
----
-
-#### [HexaMotion](https://github.com/hexakinetica/HexaMotion)
-
-Motion control software foundation.
-
-HexaMotion contains the core motion-control logic used to support robot movement, kinematics, trajectory handling, and hardware integration.
-
-Status: **active development**
-
----
-
-### Hardware
-
-#### [HexaArm Mini Maker](https://github.com/hexakinetica/HexaArm-Mini)
-
-Open hardware desktop robot arm.
-
-HexaArm Mini Maker is the current public Open Hardware platform. It is designed as an accessible desktop robot arm for prototyping, and software validation.
-
-The CAD files are published in the repository.
-
-Status: **CAD published / Pre-prototype / active development**
-
----
-
-#### [HexaCore](https://github.com/hexakinetica/HexaCore)
-
-Robot controller architecture.
-
-HexaCore is the controller direction of the platform. It is built around a modular control architecture and is intended to connect the software stack with real robot hardware.
-
-The controller CAD is published in the repository.
-
-Status: **CAD published / Pre-prototype active development**
-
----
-
-#### [HexaArm Hybrid](https://github.com/hexakinetica/HexaArm-Hybrid)
-
-Validation robot.
-
-HexaArm Hybrid is used to test different actuator types, control methods, and hardware configurations on a shared software and controller stack.
-
-It is not the final product. It is a validation platform used to reduce technical risk before moving toward larger robot arms.
-
-Status: **validation platform** 
-
----
-
-## How the Pieces Connect
-
-HexaKinetica is built as one system:
-
-- **HexaArm Mini Maker** — accessible open hardware starting point
-- **HexaArm Hybrid** — validation platform for actuators and control methods
-- **HexaCore** — controller architecture
-- **HexaStudio** — operator interface and simulation environment
-- **HexaMotion** — motion-control software foundation
-- **HexaArm Medium Pro** — target medium-class robot arm direction
-
-The project is currently focused on turning these parts into a coherent robotics platform.
-
----
-
-## What This Project Is
-
-HexaKinetica is:
-
-- an early-stage robotics project
-- a robot arm development platform
-- a hardware and software R&D ecosystem
-- a step-by-step path toward a medium-class robot arm
-- an attempt to make robot arm development more accessible and understandable
----
-
-## Repositories
-
-| Repository | Role | Status |
-|---|---|---|
-| [HexaStudio](https://github.com/hexakinetica/HexaStudio) | Operator software and simulation | Active development |
-| [HexaMotion](https://github.com/hexakinetica/HexaMotion) | Motion control software | Active development |
-| [HexaArm Mini Maker](https://github.com/hexakinetica/HexaArm-Mini) | Open hardware desktop robot arm | CAD published |
-| [HexaCore](https://github.com/hexakinetica/HexaCore) | Robot controller architecture | CAD published |
-| [HexaArm Hybrid](https://github.com/hexakinetica/HexaArm-Hybrid) | Validation robot | R&D |
-| [HexaArm Medium Pro](https://github.com/hexakinetica/HexaArm-Medium) | Target medium-class platform | Overview / under development |
-
----
-
-## Contact
-
-#### contact@hexakinetica.com
-
-GitHub:  [@hexakinetica](https://github.com/hexakinetica)  
-YouTube: [@Hexakinetica](https://www.youtube.com/@Hexakinetica)
+Do you have a task for the arm, or want to join a pilot? Write to [contact@hexakinetica.com](mailto:contact@hexakinetica.com) or visit [hexakinetica.com](https://www.hexakinetica.com).
